@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIPsphere - Discover India (Separated)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+            <a href="#" class="text-3xl font-extrabold text-primary-accent">TRIP<span class="text-secondary-dark">sphere</span></a>
+            <nav id="navbar" class="hidden md:flex space-x-6 text-lg">
+                <a href="#home" class="text-secondary-dark hover:text-primary-accent font-medium transition duration-200">Home</a>
+                <a href="#book" class="text-secondary-dark hover:text-primary-accent font-medium transition duration-200">Book</a>
+                <a href="#packages" class="text-secondary-dark hover:text-primary-accent font-medium transition duration-200">Packages</a>
+                <a href="#services" class="text-secondary-dark hover:text-primary-accent font-medium transition duration-200">Services</a>
+                <a href="#gallery" class="text-secondary-dark hover:text-primary-accent font-medium transition duration-200">Gallery</a>
+                <a href="#review" class="text-secondary-dark hover:text-primary-accent font-medium transition duration-200">Review</a>
+                <a href="#contact" class="text-secondary-dark hover:text-primary-accent font-medium transition duration-200">Contact</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <i class="fas fa-search text-xl text-secondary-dark cursor-pointer hover:text-primary-accent transition duration-200" id="search-btn"></i>
+                <i class="fas fa-user text-xl text-secondary-dark cursor-pointer hover:text-primary-accent transition duration-200" id="login-btn"></i>
+                <i class="fas fa-bars text-xl text-secondary-dark cursor-pointer hover:text-primary-accent transition duration-200 md:hidden" id="menu-btn"></i>
+            </div>
+            
+            <form class="absolute top-16 right-4 p-6 bg-white shadow-2xl w-80 hidden z-50 rounded-lg border-t-4 border-primary-accent" id="login-form">
+                <h3 class="text-xl font-semibold mb-4 text-center text-secondary-dark">Login Now</h3>
+                <input type="email" placeholder="Email" class="p-2 mb-3 border border-gray-300 w-full rounded">
+                <input type="password" placeholder="Password" class="p-2 mb-4 border border-gray-300 w-full rounded">
+                <input type="submit" value="Login" class="bg-primary-accent text-white font-semibold py-2 w-full rounded cursor-pointer hover:opacity-90 transition">
+                <p class="text-sm mt-3 text-center">Don't have an account? <a href="#" class="text-primary-accent hover:underline">Register Now</a></p>
+            </form>
+        </div>
+    </header>
+
+    <section class="home text-center text-white relative overflow-hidden" id="home">
+        <div class="max-w-4xl mx-auto relative z-10 p-4 pt-32 pb-24">
+            <h1 class="text-6xl md:text-7xl font-extrabold mb-4 drop-shadow-lg leading-tight">EXPLORE INDIA. LIVE THE ADVENTURE.</h1>
+            <p class="text-xl md:text-2xl font-light mb-8 drop-shadow-md">Your perfect journey begins here. Discover the diversity of Incredible India.</p>
+            <a href="#packages" class="inline-block bg-primary-accent text-white text-xl font-bold py-3 px-10 rounded-full shadow-2xl hover:scale-105 transition duration-300 transform">View Packages</a>
+        </div>
+        
+        <div class="video-container">
+            <video src="14189975_1920_1080_50fps.mp4" id="video-slider" loop autoplay muted></video>
+        </div>
+    </section>
+
+    ---
+
+    <section class="book py-24 max-w-7xl mx-auto px-6" id="book">
+        <h2 class="text-4xl font-extrabold text-center mb-16 text-secondary-dark">
+            <span class="text-primary-accent">B</span>OOK <span class="text-primary-accent">Y</span>OUR <span class="text-primary-accent">T</span>RIP
+        </h2>
+
+        <div class="flex flex-wrap lg:flex-nowrap items-stretch gap-12">
+            <div class="w-full lg:w-5/12 hidden md:block">
+                <img src="pexels-sudipta-1603650.jpg" alt="Taj Mahal at sunrise" class="w-full h-full rounded-3xl shadow-2xl object-cover object-center border-4 border-primary-accent">
+            </div>
+
+            <div class="w-full lg:w-7/12 bg-white p-10 rounded-3xl shadow-2xl border-t-8 border-primary-accent">
+                <form class="booking-form">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Where to?" required class="p-3 border border-gray-300 rounded">
+                        <input type="number" placeholder="How many guests?" required class="p-3 border border-gray-300 rounded">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="date" required class="p-3 border border-gray-300 rounded">
+                        <select required class="p-3 border border-gray-300 rounded appearance-none">
+                            <option value="" disabled selected>Choose a package...</option>
+                            <option value="goa">Goa - Beach Blitz</option>
+                            <option value="jaipur">Jaipur - Royal Rajasthan</option>
+                            <option value="kerala">Kerala - Backwater Bliss</option>
+                            <option value="custom">Custom Adventure</option>
+                        </select>
+                    </div>
+                    <input type="text" placeholder="Your name" required class="p-3 border border-gray-300 rounded">
+                    <input type="email" placeholder="Your email" required class="p-3 border border-gray-300 rounded">
+                    
+                    <textarea placeholder="Tell us about your trip (optional)" rows="4" class="p-3 border border-gray-300 rounded w-full"></textarea>
+
+                    <input type="submit" value="Book Now" class="bg-primary-accent text-white text-xl font-bold py-3 w-full rounded-full shadow-lg cursor-pointer hover:opacity-90 transition duration-300 mt-4">
+                </form>
+            </div>
+        </div>
+    </section>
+
+    ---
+
+    <section class="packages py-24 px-6" id="packages">
+        <h2 class="text-4xl font-extrabold text-center mb-16 text-secondary-dark">
+            <span class="text-primary-accent">O</span>UR <span class="text-primary-accent">P</span>ACKAGES
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
+             <div class="box bg-white rounded-2xl overflow-hidden shadow-xl border-t-8 border-primary-accent transform hover:scale-[1.02] transition duration-500 group">
+                <img src="pexels-asadphoto-457882.jpg" alt="Goa Beach" class="h-64 w-full object-cover group-hover:opacity-90 transition duration-300">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-2 text-secondary-dark">Goa - Beach Blitz</h3>
+                    <div class="stars text-yellow-500 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">Sun, sand, and unforgettable parties. Explore Calangute and Baga.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-3xl font-bold text-primary-accent">₹14,999</span>
+                        <a href="#book" class="bg-secondary-dark text-white py-2 px-5 rounded-full text-lg hover:bg-primary-accent transition">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="box bg-white rounded-2xl overflow-hidden shadow-xl border-t-8 border-primary-accent transform hover:scale-[1.02] transition duration-500 group">
+                <img src="pexels-prateekkatyal-7389639.jpg" alt="Hawa Mahal Jaipur" class="h-64 w-full object-cover group-hover:opacity-90 transition duration-300">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-2 text-secondary-dark">Jaipur - Royal Rajasthan</h3>
+                    <div class="stars text-yellow-500 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">Palaces, forts, and the vibrant Pink City's culture and history.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-3xl font-bold text-primary-accent">₹18,500</span>
+                        <a href="#book" class="bg-secondary-dark text-white py-2 px-5 rounded-full text-lg hover:bg-primary-accent transition">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="box bg-white rounded-2xl overflow-hidden shadow-xl border-t-8 border-primary-accent transform hover:scale-[1.02] transition duration-500 group">
+                <img src="pexels-anoop1992-5656543.jpg" alt="Kerala Backwaters" class="h-64 w-full object-cover group-hover:opacity-90 transition duration-300">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-2 text-secondary-dark">Kerala - Backwater Bliss</h3>
+                    <div class="stars text-yellow-500 mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">Houseboat cruises through serene canals and lush palm-fringed nature.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-3xl font-bold text-primary-accent">₹22,900</span>
+                        <a href="#book" class="bg-secondary-dark text-white py-2 px-5 rounded-full text-lg hover:bg-primary-accent transition">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    ---
+
+    <section class="services py-24 px-6 bg-white" id="services">
+        <h2 class="text-4xl font-extrabold text-center mb-16 text-secondary-dark">
+            <span class="text-primary-accent">O</span>UR <span class="text-primary-accent">A</span>WESOME <span class="text-primary-accent">S</span>ERVICES
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-10 max-w-7xl mx-auto text-center">
+            <div class="p-8 shadow-xl rounded-xl border-t-4 border-primary-accent">
+                <i class="fas fa-globe text-5xl text-primary-accent mb-4"></i>
+                <h3 class="text-2xl font-semibold mb-3 text-secondary-dark">24/7 Global Support</h3>
+                <p class="text-gray-600">Immediate assistance wherever you are in India. We've got your back day and night.</p>
+            </div>
+            <div class="p-8 shadow-xl rounded-xl border-t-4 border-primary-accent">
+                <i class="fas fa-route text-5xl text-primary-accent mb-4"></i>
+                <h3 class="text-2xl font-semibold mb-3 text-secondary-dark">Custom Itineraries</h3>
+                <p class="text-gray-600">Tailored routes, hidden gems, and local experiences built just for your travel style.</p>
+            </div>
+            <div class="p-8 shadow-xl rounded-xl border-t-4 border-primary-accent">
+                <i class="fas fa-shield-alt text-5xl text-primary-accent mb-4"></i>
+                <h3 class="text-2xl font-semibold mb-3 text-secondary-dark">Secure Booking</h3>
+                <p class="text-gray-600">Travel insurance, secure payments, and flexible cancellation options for peace of mind.</p>
+            </div>
+        </div>
+    </section>
+
+    ---
+
+    <section class="gallery py-24 px-6" id="gallery">
+        <h2 class="text-4xl font-extrabold text-center mb-16 text-secondary-dark">
+            <span class="text-primary-accent">T</span>RAVEL <span class="text-primary-accent">G</span>ALLERY
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+            
+            <div class="gallery-box overflow-hidden rounded-xl shadow-xl relative h-64 border-8 border-white group">
+                <img src="pexels-abdulkayum97-25252031.jpg" alt="Himalayan Mountains, India" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="gallery-content rounded-xl">
+                    <h3 class="text-xl font-bold">Himalayas</h3>
+                    <p class="text-sm">Trek the majestic peaks.</p>
+                </div>
+            </div>
+            <div class="gallery-box overflow-hidden rounded-xl shadow-xl relative h-64 border-8 border-white group">
+                <img src="pexels-nitindeshwal009-21047821.jpg" alt="Varanasi Ghats" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="gallery-content rounded-xl">
+                    <h3 class="text-xl font-bold">Varanasi</h3>
+                    <p class="text-sm">Spiritual Ganga Aarti.</p>
+                </div>
+            </div>
+            <div class="gallery-box overflow-hidden rounded-xl shadow-xl relative h-64 border-8 border-white group">
+                <img src="pexels-iamrizwan-1320663.jpg" alt="Mumbai Cityscape" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="gallery-content rounded-xl">
+                    <h3 class="text-xl font-bold">Mumbai</h3>
+                    <p class="text-sm">The City That Never Sleeps.</p>
+                </div>
+            </div>
+            <div class="gallery-box overflow-hidden rounded-xl shadow-xl relative h-64 border-8 border-white group">
+                <img src="pexels-nikhlesh-tyagi-1610382-14095829.jpg" alt="Leh Ladakh Landscapes" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="gallery-content rounded-xl">
+                    <h3 class="text-xl font-bold">Ladakh</h3>
+                    <p class="text-sm">High-Altitude Desert.</p>
+                </div>
+            </div>
+            <div class="gallery-box overflow-hidden rounded-xl shadow-xl relative h-64 border-8 border-white group">
+                <img src="pexels-esther-234072-5690494.jpg" alt="Meenakshi Amman Temple" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="gallery-content rounded-xl">
+                    <h3 class="text-xl font-bold">Madurai</h3>
+                    <p class="text-sm">Meenakshi Temple.</p>
+                </div>
+            </div>
+             <div class="gallery-box overflow-hidden rounded-xl shadow-xl relative h-64 border-8 border-white group">
+                <img src="pexels-tranmautritam-90336.jpg" alt="Andaman Islands Beach" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="gallery-content rounded-xl">
+                    <h3 class="text-xl font-bold">Andaman</h3>
+                    <p class="text-sm">Tropical Beach Paradise.</p>
+                </div>
+            </div>
+            <div class="gallery-box overflow-hidden rounded-xl shadow-xl relative h-64 border-8 border-white group">
+                <img src="pexels-nikhil-manan-1536524-28892091.jpg" alt="Golden Temple Amritsar" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="gallery-content rounded-xl">
+                    <h3 class="text-xl font-bold">Amritsar</h3>
+                    <p class="text-sm">The Golden Temple.</p>
+                </div>
+            </div>
+            <div class="gallery-box overflow-hidden rounded-xl shadow-xl relative h-64 border-8 border-white group">
+                <img src="pexels-miguel-cuenca-67882473-29493515.jpg" alt="Elephant Festival Rajasthan" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="gallery-content rounded-xl">
+                    <h3 class="text-xl font-bold">Rajasthan</h3>
+                    <p class="text-sm">Vibrant Desert Culture.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    ---
+
+    <section class="review py-24 px-6 bg-white" id="review">
+        <h2 class="text-4xl font-extrabold text-center mb-16 text-secondary-dark">
+            <span class="text-primary-accent">H</span>APPY <span class="text-primary-accent">T</span>RAVELLERS
+        </h2>
+        <div class="grid md:grid-cols-3 gap-10 max-w-7xl mx-auto">
+            
+            <div class="review-box">
+                <div class="stars text-yellow-500 mb-3 text-xl">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-700 italic mb-4">"The Kerala backwaters tour was seamless and breathtaking. Everything was handled perfectly, from the houseboat to the food. Highly recommend TRIPsphere!"</p>
+                <h4 class="font-semibold text-secondary-dark">- Anjali Sharma, Mumbai</h4>
+            </div>
+
+            <div class="review-box">
+                <div class="stars text-yellow-500 mb-3 text-xl">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="text-gray-700 italic mb-4">"Our family trip to Rajasthan was magical. The hotels were excellent, and the guides were knowledgeable. A true royal experience!"</p>
+                <h4 class="font-semibold text-secondary-dark">- David Lee, New York</h4>
+            </div>
+
+            <div class="review-box">
+                <div class="stars text-yellow-500 mb-3 text-xl">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-700 italic mb-4">"The mountain expedition was challenging but rewarding. 24/7 support was fantastic when we needed it. Best travel agency in India, hands down."</p>
+                <h4 class="font-semibold text-secondary-dark">- Priya Singh, Delhi</h4>
+            </div>
+            
+        </div>
+    </section>
+
+    ---
+
+    <section class="contact py-24 px-6" id="contact">
+        <h2 class="text-4xl font-extrabold text-center mb-16 text-secondary-dark">
+            <span class="text-primary-accent">G</span>ET <span class="text-primary-accent">I</span>N <span class="text-primary-accent">T</span>OUCH
+        </h2>
+
+        <div class="max-w-4xl mx-auto bg-white p-10 rounded-2xl shadow-2xl border-t-8 border-secondary-dark">
+            <form class="booking-form space-y-4">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Your Full Name" required class="p-3 border border-gray-300 rounded">
+                    <input type="email" placeholder="Your Email Address" required class="p-3 border border-gray-300 rounded">
+                </div>
+                <input type="text" placeholder="Subject" required class="p-3 border border-gray-300 rounded w-full">
+                <textarea placeholder="Your Message" rows="6" required class="p-3 border border-gray-300 rounded w-full"></textarea>
+                <input type="submit" value="Send Message" class="bg-secondary-dark text-white text-xl font-bold py-3 w-full rounded-full shadow-lg cursor-pointer hover:bg-primary-accent transition duration-300">
+            </form>
+        </div>
+    </section>
+
+    ---
+
+    <footer class="bg-secondary-dark text-white p-10 text-center mt-12">
+        <div class="max-w-7xl mx-auto">
+             <div class="flex justify-center space-x-6 mb-4">
+                <a href="#" class="hover:text-primary-accent transition"><i class="fab fa-facebook-f text-2xl"></i></a>
+                <a href="#" class="hover:text-primary-accent transition"><i class="fab fa-twitter text-2xl"></i></a>
+                <a href="#" class="hover:text-primary-accent transition"><i class="fab fa-instagram text-2xl"></i></a>
+                <a href="#" class="hover:text-primary-accent transition"><i class="fab fa-linkedin-in text-2xl"></i></a>
+            </div>
+            <p class="text-lg">&copy; 2025 TRIPsphere. Adventure is Calling.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
